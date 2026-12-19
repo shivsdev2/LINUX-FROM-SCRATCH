@@ -1,0 +1,17 @@
+Not exactly a issue but a descision
+
+Iam going with creating a dedicated directory for LFS inside my BTRFS system as my partitions are basically fucked up
+due to me running random commands without understanding shit they did when i was a newbie. 
+
+Mounted /lfs/ by 
+
+*sudo mkdir -p /mnt/lfs*
+
+
+I dont have to worry about choosing 10GB or 30GB as this lives inside my btrfs, shares space with my Fedora :)
+So, GRUB, will be saved at /mnt/lfs/boot/
+
+I have created /boot/ , /home/ , /usr/ directories as they were *Highly Recomended* and made sense to me.
+
+I havent added /opt directory as i wont be doing BLFS.
+
