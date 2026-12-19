@@ -1,0 +1,30 @@
+First issue, was a very small issue.
+
+I had two different parser generators on my machine, 
+ - GNU Bison, the one required by LFS
+ - BYACC, the other implementation of *yacc* command.
+
+Although bison was installed, running
+
+*yacc --version* 
+returned
+
+yacc - 2.0 20260126
+
+
+Running 
+rpm -qf /usr/bin/yacc
+
+Confirmed that, */usr/bin/yacc* belonged to,
+byacc-2.0.20260126-1.fc45.x86_64
+
+The *yacc* command was pointing to BYACC instead of GNU Bison.
+
+
+Fix:
+
+Replacing the existing *yacc* executable with sym link to bison,
+
+Create the symlink
+
+*sudo ln -s /usr/bin/bison /usr/bin/yacc*
