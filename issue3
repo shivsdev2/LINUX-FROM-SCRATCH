@@ -1,0 +1,244 @@
+Issue faced while bulding:  GCC-16.2.0 - Pass 1
+
+lfs:/mnt/lfs/sources/gcc$ make -j 1
+make[1]: Entering directory '/mnt/lfs/sources/gcc'
+make[2]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp'
+make  all-recursive
+make[3]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp'
+Making all in tests
+make[4]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/tests'
+Making all in .
+make[5]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/tests'
+make[5]: Nothing to be done for 'all-am'.
+make[5]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/tests'
+Making all in devel
+make[5]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/tests/devel'
+make[5]: Nothing to be done for 'all'.
+make[5]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/tests/devel'
+Making all in mpn
+make[5]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/tests/mpn'
+make[5]: Nothing to be done for 'all'.
+make[5]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/tests/mpn'
+Making all in mpz
+make[5]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/tests/mpz'
+make[5]: Nothing to be done for 'all'.
+make[5]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/tests/mpz'
+Making all in mpq
+make[5]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/tests/mpq'
+make[5]: Nothing to be done for 'all'.
+make[5]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/tests/mpq'
+Making all in mpf
+make[5]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/tests/mpf'
+make[5]: Nothing to be done for 'all'.
+make[5]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/tests/mpf'
+Making all in rand
+make[5]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/tests/rand'
+make[5]: Nothing to be done for 'all'.
+make[5]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/tests/rand'
+Making all in misc
+make[5]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/tests/misc'
+make[5]: Nothing to be done for 'all'.
+make[5]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/tests/misc'
+Making all in cxx
+make[5]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/tests/cxx'
+make[5]: Nothing to be done for 'all'.
+make[5]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/tests/cxx'
+make[4]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/tests'
+Making all in mpn
+make[4]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/mpn'
+make[4]: Nothing to be done for 'all'.
+make[4]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/mpn'
+Making all in mpz
+make[4]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/mpz'
+make[4]: Nothing to be done for 'all'.
+make[4]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/mpz'
+Making all in mpq
+make[4]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/mpq'
+make[4]: Nothing to be done for 'all'.
+make[4]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/mpq'
+Making all in mpf
+make[4]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/mpf'
+make[4]: Nothing to be done for 'all'.
+make[4]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/mpf'
+Making all in printf
+make[4]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/printf'
+make[4]: Nothing to be done for 'all'.
+make[4]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/printf'
+Making all in scanf
+make[4]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/scanf'
+make[4]: Nothing to be done for 'all'.
+make[4]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/scanf'
+Making all in rand
+make[4]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/rand'
+make[4]: Nothing to be done for 'all'.
+make[4]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/rand'
+Making all in cxx
+make[4]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/cxx'
+make[4]: Nothing to be done for 'all'.
+make[4]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/cxx'
+Making all in demos
+make[4]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/demos'
+Making all in calc
+make[5]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/demos/calc'
+make  all-am
+make[6]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/demos/calc'
+make[6]: Nothing to be done for 'all-am'.
+make[6]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/demos/calc'
+make[5]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/demos/calc'
+Making all in expr
+make[5]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/demos/expr'
+make[5]: Nothing to be done for 'all'.
+make[5]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/demos/expr'
+make[5]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/demos'
+make[5]: Nothing to be done for 'all-am'.
+make[5]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/demos'
+make[4]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/demos'
+Making all in tune
+make[4]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/tune'
+make[4]: Nothing to be done for 'all'.
+make[4]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/tune'
+Making all in doc
+make[4]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/doc'
+make[4]: Nothing to be done for 'all'.
+make[4]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp/doc'
+make[4]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp'
+make[4]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp'
+make[3]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp'
+make[2]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gmp'
+make[2]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/mpfr'
+Making all in doc
+make[3]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/mpfr/doc'
+make[3]: Nothing to be done for 'all'.
+make[3]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/mpfr/doc'
+Making all in src
+make[3]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/mpfr/src'
+make  all-am
+make[4]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/mpfr/src'
+make[4]: Nothing to be done for 'all-am'.
+make[4]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/mpfr/src'
+make[3]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/mpfr/src'
+Making all in tests
+make[3]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/mpfr/tests'
+make[3]: Nothing to be done for 'all'.
+make[3]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/mpfr/tests'
+Making all in tune
+make[3]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/mpfr/tune'
+make[3]: Nothing to be done for 'all'.
+make[3]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/mpfr/tune'
+Making all in tools/bench
+make[3]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/mpfr/tools/bench'
+make[3]: Nothing to be done for 'all'.
+make[3]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/mpfr/tools/bench'
+make[3]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/mpfr'
+make[3]: Nothing to be done for 'all-am'.
+make[3]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/mpfr'
+make[2]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/mpfr'
+make[2]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/mpc'
+make  all-recursive
+make[3]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/mpc'
+Making all in src
+make[4]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/mpc/src'
+make[4]: Nothing to be done for 'all'.
+make[4]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/mpc/src'
+Making all in tests
+make[4]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/mpc/tests'
+make[4]: Nothing to be done for 'all'.
+make[4]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/mpc/tests'
+Making all in doc
+make[4]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/mpc/doc'
+make[4]: Nothing to be done for 'all'.
+make[4]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/mpc/doc'
+Making all in tools
+make[4]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/mpc/tools'
+Making all in bench
+make[5]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/mpc/tools/bench'
+make[5]: Nothing to be done for 'all'.
+make[5]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/mpc/tools/bench'
+Making all in mpcheck
+make[5]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/mpc/tools/mpcheck'
+make[5]: Nothing to be done for 'all'.
+make[5]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/mpc/tools/mpcheck'
+make[5]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/mpc/tools'
+make[5]: Nothing to be done for 'all-am'.
+make[5]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/mpc/tools'
+make[4]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/mpc/tools'
+make[4]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/mpc'
+make[4]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/mpc'
+make[3]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/mpc'
+make[2]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/mpc'
+make[2]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/libiberty'
+make[3]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/libiberty/testsuite'
+make[3]: Nothing to be done for 'all'.
+make[3]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/libiberty/testsuite'
+make[2]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/libiberty'
+make[2]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/lto-plugin'
+make  all-am
+make[3]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/lto-plugin'
+make[3]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/lto-plugin'
+make[2]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/lto-plugin'
+make[2]: Entering directory '/mnt/lfs/sources/gcc/build-x86_64-pc-linux-gnu/libiberty'
+make[3]: Entering directory '/mnt/lfs/sources/gcc/build-x86_64-pc-linux-gnu/libiberty/testsuite'
+make[3]: Nothing to be done for 'all'.
+make[3]: Leaving directory '/mnt/lfs/sources/gcc/build-x86_64-pc-linux-gnu/libiberty/testsuite'
+make[2]: Leaving directory '/mnt/lfs/sources/gcc/build-x86_64-pc-linux-gnu/libiberty'
+make[2]: Entering directory '/mnt/lfs/sources/gcc/build-x86_64-pc-linux-gnu/libcpp'
+test -f config.h || (rm -f stamp-h1 && make stamp-h1)
+make[2]: Leaving directory '/mnt/lfs/sources/gcc/build-x86_64-pc-linux-gnu/libcpp'
+make[2]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/zlib'
+true "AR_FLAGS=rc" "CC_FOR_BUILD=gcc" "CFLAGS=-g -O2    " "CXXFLAGS=-g -O2    " "CFLAGS_FOR_BUILD=-g -O2" "CFLAGS_FOR_TARGET=-g -O2" "INSTALL=/usr/bin/install -c" "INSTALL_DATA=/usr/bin/install -c -m 644" "INSTALL_PROGRAM=/usr/bin/install -c" "INSTALL_SCRIPT=/usr/bin/install -c" "LDFLAGS=" "LIBCFLAGS=-g -O2  " "LIBCFLAGS_FOR_TARGET=-g -O2" "MAKE=make" "MAKEINFO=makeinfo --split-size=5000000 --split-size=5000000 " "PICFLAG=" "PICFLAG_FOR_TARGET=" "SHELL=/bin/sh" "EXPECT=expect" "RUNTEST=runtest" "RUNTESTFLAGS=" "exec_prefix=/mnt/lfs/tools" "infodir=/mnt/lfs/tools/share/info" "libdir=/mnt/lfs/tools/lib" "prefix=/mnt/lfs/tools" "tooldir=/mnt/lfs/tools/x86_64-lfs-linux-gnu" "AR=ar --plugin /usr/libexec/gcc/x86_64-redhat-linux/16/liblto_plugin.so" "AS=as" "CC=gcc" "CXX=g++" "LD=ld" "LIBCFLAGS=-g -O2  " "NM=nm --plugin /usr/libexec/gcc/x86_64-redhat-linux/16/liblto_plugin.so" "PICFLAG=" "RANLIB=ranlib --plugin /usr/libexec/gcc/x86_64-redhat-linux/16/liblto_plugin.so" "DESTDIR=" DO=all multi-do # make
+make[2]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/zlib'
+make[2]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/libbacktrace'
+make  all-am
+make[3]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/libbacktrace'
+true  DO=all multi-do # make
+make[3]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/libbacktrace'
+make[2]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/libbacktrace'
+make[2]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/libcpp'
+test -f config.h || (rm -f stamp-h1 && make stamp-h1)
+make[2]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/libcpp'
+make[2]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/libcody'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/libcody'
+make[2]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/libdecnumber'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/libdecnumber'
+make[2]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gcc'
+make[2]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/gcc'
+make[2]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/c++tools'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/c++tools'
+make[2]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/libcc1'
+make  all-am
+make[3]: Entering directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/libcc1'
+make[3]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/libcc1'
+make[2]: Leaving directory '/mnt/lfs/sources/gcc/host-x86_64-pc-linux-gnu/libcc1'
+Checking multilib configuration for libgcc...
+make[2]: Entering directory '/mnt/lfs/sources/gcc/x86_64-lfs-linux-gnu/libgcc'
+Makefile:185: ../.././gcc/libgcc.mvars: No such file or directory
+make[2]: *** No rule to make target '../.././gcc/libgcc.mvars'.  Stop.
+make[2]: Leaving directory '/mnt/lfs/sources/gcc/x86_64-lfs-linux-gnu/libgcc'
+make[1]: *** [Makefile:13884: all-target-libgcc] Error 2
+make[1]: Leaving directory '/mnt/lfs/sources/gcc'
+make: *** [Makefile:1083: all] Error 2
+lfs:/mnt/lfs/sources/gcc$          
+
+
+Note that was not building in a seperate directory.
+
+
+Important lines:
+
+Makefile:185: ../.././gcc/libgcc.mvars: No such file or directory
+make[2]: *** No rule to make target '../.././gcc/libgcc.mvars'. Stop.
+make[1]: *** [Makefile:13884: all-target-libgcc] Error 2
+
+Its pretty obvious that it failed while building *libgcc* and GCC expects gcc/libgcc.mvars but it does not exist.
+GMP, MPFR, MPC completed without errors.
+
+After some very obvious investigations, it turned out to be that GCC pass 2 requries a seperate
+build directoy but my dumb-ass was trying to be smart. Lesson learned.
+
+
+
+
+
