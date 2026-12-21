@@ -1,0 +1,156 @@
+My dumbass decided to mess up a build.
+
+
+
+While building *6.17. Binutils-2.47 - Pass 2* i basically stopped the program mid build,
+Iam attaching the logs below 
+
+lfs:/mnt/lfs/sources/binutils-2.47/build$ make
+make[1]: Entering directory '/mnt/lfs/sources/binutils-2.47/build'
+make[1]: Nothing to be done for 'all-target'.
+Configuring in ./binutils
+Configuring in ./zlib
+Configuring in ./gas
+Configuring in ./libsframe
+Configuring in ./etc
+Configuring in ./bfd
+Configuring in ./gprof
+make[2]: Entering directory '/mnt/lfs/sources/binutils-2.47/build/libiberty'
+make[3]: Entering directory '/mnt/lfs/sources/binutils-2.47/build/libiberty/testsuite'
+make[3]: Nothing to be done for 'all'.
+make[3]: Leaving directory '/mnt/lfs/sources/binutils-2.47/build/libiberty/testsuite'
+make[2]: Leaving directory '/mnt/lfs/sources/binutils-2.47/build/libiberty'
+configure: loading site script /mnt/lfs/usr/share/config.site
+configure: loading cache ./config.cache
+checking whether to enable maintainer-specific portions of Makefiles... no
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... configure: loading site script /mnt/lfs/usr/share/config.site
+configure: loading cache ./config.cache
+configure: loading site script /mnt/lfs/usr/share/config.site
+yes
+configure: loading site script /mnt/lfs/usr/share/config.site
+configure: loading site script /mnt/lfs/usr/share/config.site
+configure: loading cache ./config.cache
+configure: loading cache ./config.cache
+configure: loading site script /mnt/lfs/usr/share/config.site
+configure: loading cache ./config.cache
+configure: loading cache ./config.cache
+checking build system type... checking for x86_64-lfs-linux-gnu-strip... x86_64-lfs-linux-gnu-strip
+checking for a thread-safe mkdir -p... checking build system type... checking build system type... checking build system type... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... x86_64-pc-linux-gnu
+checking host system type... checking build system type... configure: loading site script /mnt/lfs/usr/share/config.site
+x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking host system type... configure: loading cache ./config.cache
+x86_64-lfs-linux-gnu
+checking target system type... x86_64-pc-linux-gnu
+checking host system type... yes
+checking whether make supports nested variables... x86_64-lfs-linux-gnu
+checking target system type... x86_64-lfs-linux-gnu
+x86_64-lfs-linux-gnu
+checking target system type... checking target system type... x86_64-lfs-linux-gnu
+checking for a BSD-compatible install... x86_64-lfs-linux-gnu
+/usr/bin/install -c
+checking whether build environment is sane... checking target system type... checking build system type... yes
+configure: error: source directory already configured; run "make distclean" there first
+yes
+x86_64-lfs-linux-gnu
+checking for a BSD-compatible install... x86_64-lfs-linux-gnu
+/usr/bin/install -c
+checking whether build environment is sane... x86_64-lfs-linux-gnu
+checking for x86_64-lfs-linux-gnu-gcc... x86_64-lfs-linux-gnu-gcc
+checking for a BSD-compatible install... /usr/bin/install -c
+x86_64-lfs-linux-gnu
+checking whether build environment is sane... checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... x86_64-pc-linux-gnu
+checking host system type... yes
+yes
+yes
+checking for x86_64-lfs-linux-gnu-strip... x86_64-lfs-linux-gnu-strip
+checking for a thread-safe mkdir -p... x86_64-lfs-linux-gnu
+checking target system type... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... checking for x86_64-lfs-linux-gnu-strip... x86_64-lfs-linux-gnu-strip
+checking for a thread-safe mkdir -p... checking for x86_64-lfs-linux-gnu-strip... x86_64-lfs-linux-gnu-strip
+checking for a thread-safe mkdir -p... checking for x86_64-lfs-linux-gnu-strip... x86_64-lfs-linux-gnu-strip
+/usr/bin/mkdir -p
+checking for a thread-safe mkdir -p... checking for gawk... gawk
+checking whether make sets $(MAKE)... x86_64-lfs-linux-gnu
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... make[1]: *** [Makefile:4762: configure-etc] Error 1
+make[1]: *** Waiting for unfinished jobs....
+/usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+yes
+yes
+yes
+checking whether make supports nested variables... yes
+checking whether make supports nested variables... yes
+checking for x86_64-lfs-linux-gnu-strip... x86_64-lfs-linux-gnu-strip
+checking for a thread-safe mkdir -p... checking whether make supports nested variables... configure: error: source directory already configured; run "make distclean" there first
+checking whether make supports nested variables... yes
+/usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... configure: error: source directory already configured; run "make distclean" there first
+yes
+yes
+checking whether the C compiler works... configure: error: source directory already configured; run "make distclean" there first
+configure: error: source directory already configured; run "make distclean" there first
+yes
+checking whether make supports nested variables... yes
+make[1]: *** [Makefile:6886: configure-gprof] Error 1
+configure: error: source directory already configured; run "make distclean" there first
+make[1]: *** [Makefile:9978: configure-zlib] Error 1
+make[1]: *** [Makefile:4064: configure-binutils] Error 1
+make[1]: *** [Makefile:5474: configure-gas] Error 1
+make[1]: *** [Makefile:3078: configure-bfd] Error 1
+yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... yes
+checking for suffix of object files... o
+checking whether we are using the GNU C compiler... yes
+checking whether x86_64-lfs-linux-gnu-gcc accepts -g... yes
+checking for x86_64-lfs-linux-gnu-gcc option to accept ISO C89... none needed
+checking whether x86_64-lfs-linux-gnu-gcc understands -c and -o together... yes
+checking how to run the C preprocessor... x86_64-lfs-linux-gnu-gcc -E
+checking for grep that handles long lines and -e... /usr/bin/grep
+checking for egrep... /usr/bin/grep -E
+checking for ANSI C header files... yes
+checking for sys/types.h... yes
+checking for sys/stat.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for memory.h... yes
+checking for strings.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for unistd.h... yes
+checking minix/config.h usability... no
+checking minix/config.h presence... no
+checking for minix/config.h... no
+checking whether it is safe to define __EXTENSIONS__... yes
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for x86_64-lfs-linux-gnu-strip... x86_64-lfs-linux-gnu-strip
+checking for a thread-safe mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking for style of include used by make... GNU
+checking whether make supports nested variables... yes
+configure: error: source directory already configured; run "make distclean" there first
+make[1]: *** [Makefile:11983: configure-libsframe] Error 1
+make[1]: Leaving directory '/mnt/lfs/sources/binutils-2.47/build'
+make: *** [Makefile:1033: all] Error 2
+lfs:/mnt/lfs/sources/binutils-2.47/build$ 
+
+
+This failure is obviously from preivously generated config files, in the binutils source tree NOT ONLY THE BUILD directory
+So deleting *build* only wont fix the issue, directories like etc/ , zlib/, say “source directory already configured”
+
+So i obviously had to re-extract original tarball then repeat pass2 
