@@ -153,4 +153,122 @@ lfs:/mnt/lfs/sources/binutils-2.47/build$
 This failure is obviously from preivously generated config files, in the binutils source tree NOT ONLY THE BUILD directory
 So deleting *build* only wont fix the issue, directories like etc/ , zlib/, say “source directory already configured”
 
-So i obviously had to re-extract original tarball then repeat pass2 
+So i obviously had to re-extract original tarball then repeat pass2
+
+Correct logs for anyone reading it in future
+
+fs:/mnt/lfs/sources/binutils-2.47/build$ make
+make[1]: Entering directory '/mnt/lfs/sources/binutils-2.47/build'
+make[1]: Nothing to be done for 'all-target'.
+make[2]: Entering directory '/mnt/lfs/sources/binutils-2.47/build/etc'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/mnt/lfs/sources/binutils-2.47/build/etc'
+make[2]: Entering directory '/mnt/lfs/sources/binutils-2.47/build/libiberty'
+make[2]: Entering directory '/mnt/lfs/sources/binutils-2.47/build/libsframe'
+make  all-am
+make[2]: Entering directory '/mnt/lfs/sources/binutils-2.47/build/zlib'
+true "AR_FLAGS=rc" "CC_FOR_BUILD=gcc" "CFLAGS=-g -O2    " "CXXFLAGS=-g -O2    " "CFLAGS_FOR_BUILD=" "CFLAGS_FOR_TARGET=-g -O2" "INSTALL=/usr/bin/install -c" "INSTALL_DATA=/usr/bin/install -c -m 644" "INSTALL_PROGRAM=/usr/bin/install -c" "INSTALL_SCRIPT=/usr/bin/install -c" "LDFLAGS=" "LIBCFLAGS=-g -O2  " "LIBCFLAGS_FOR_TARGET=-g -O2" "MAKE=make" "MAKEINFO=makeinfo --split-size=5000000 --split-size=5000000 " "PICFLAG=-fPIC" "PICFLAG_FOR_TARGET=" "SHELL=/bin/sh" "EXPECT=expect" "RUNTEST=runtest" "RUNTESTFLAGS=" "exec_prefix=/usr" "infodir=/usr/share/info" "libdir=/usr/lib" "prefix=/usr" "tooldir=/usr/x86_64-lfs-linux-gnu" "AR=x86_64-lfs-linux-gnu-ar --plugin /mnt/lfs/tools/libexec/gcc/x86_64-lfs-linux-gnu/16.2.0/liblto_plugin.so" "AS=x86_64-lfs-linux-gnu-as" "CC=x86_64-lfs-linux-gnu-gcc" "CXX=x86_64-lfs-linux-gnu-g++" "LD=/mnt/lfs/tools/lib/gcc/x86_64-lfs-linux-gnu/16.2.0/../../../../x86_64-lfs-linux-gnu/bin/ld" "LIBCFLAGS=-g -O2  " "NM=x86_64-lfs-linux-gnu-nm --plugin /mnt/lfs/tools/libexec/gcc/x86_64-lfs-linux-gnu/16.2.0/liblto_plugin.so" "PICFLAG=-fPIC" "RANLIB=x86_64-lfs-linux-gnu-ranlib --plugin /mnt/lfs/tools/libexec/gcc/x86_64-lfs-linux-gnu/16.2.0/liblto_plugin.so" "DESTDIR=" DO=all multi-do # make
+make[3]: Entering directory '/mnt/lfs/sources/binutils-2.47/build/libsframe'
+make[2]: Leaving directory '/mnt/lfs/sources/binutils-2.47/build/zlib'
+make[3]: Entering directory '/mnt/lfs/sources/binutils-2.47/build/libiberty/testsuite'
+make[3]: Nothing to be done for 'all'.
+make[3]: Leaving directory '/mnt/lfs/sources/binutils-2.47/build/libiberty/testsuite'
+make[3]: Leaving directory '/mnt/lfs/sources/binutils-2.47/build/libsframe'
+make[2]: Leaving directory '/mnt/lfs/sources/binutils-2.47/build/libsframe'
+make[2]: Leaving directory '/mnt/lfs/sources/binutils-2.47/build/libiberty'
+make[2]: Entering directory '/mnt/lfs/sources/binutils-2.47/build/bfd'
+Making info in po
+make[3]: Entering directory '/mnt/lfs/sources/binutils-2.47/build/bfd/po'
+make[3]: Nothing to be done for 'info'.
+make[3]: Leaving directory '/mnt/lfs/sources/binutils-2.47/build/bfd/po'
+make[3]: Entering directory '/mnt/lfs/sources/binutils-2.47/build/bfd'
+make[3]: Leaving directory '/mnt/lfs/sources/binutils-2.47/build/bfd'
+make  all-recursive
+make[3]: Entering directory '/mnt/lfs/sources/binutils-2.47/build/bfd'
+Making all in po
+make[4]: Entering directory '/mnt/lfs/sources/binutils-2.47/build/bfd/po'
+make[4]: Nothing to be done for 'all'.
+make[4]: Leaving directory '/mnt/lfs/sources/binutils-2.47/build/bfd/po'
+make[4]: Entering directory '/mnt/lfs/sources/binutils-2.47/build/bfd'
+make[4]: Leaving directory '/mnt/lfs/sources/binutils-2.47/build/bfd'
+make[3]: Leaving directory '/mnt/lfs/sources/binutils-2.47/build/bfd'
+make[2]: Leaving directory '/mnt/lfs/sources/binutils-2.47/build/bfd'
+make[2]: Entering directory '/mnt/lfs/sources/binutils-2.47/build/libctf'
+make  all-recursive
+make[2]: Entering directory '/mnt/lfs/sources/binutils-2.47/build/opcodes'
+make[3]: Entering directory '/mnt/lfs/sources/binutils-2.47/build/libctf'
+make  all-recursive
+make[4]: Entering directory '/mnt/lfs/sources/binutils-2.47/build/libctf'
+make[3]: Entering directory '/mnt/lfs/sources/binutils-2.47/build/opcodes'
+make[4]: Leaving directory '/mnt/lfs/sources/binutils-2.47/build/libctf'
+make[3]: Leaving directory '/mnt/lfs/sources/binutils-2.47/build/libctf'
+make[2]: Leaving directory '/mnt/lfs/sources/binutils-2.47/build/libctf'
+Making all in .
+make[4]: Entering directory '/mnt/lfs/sources/binutils-2.47/build/opcodes'
+make[4]: Leaving directory '/mnt/lfs/sources/binutils-2.47/build/opcodes'
+Making all in po
+make[4]: Entering directory '/mnt/lfs/sources/binutils-2.47/build/opcodes/po'
+make[4]: Nothing to be done for 'all'.
+make[4]: Leaving directory '/mnt/lfs/sources/binutils-2.47/build/opcodes/po'
+make[3]: Leaving directory '/mnt/lfs/sources/binutils-2.47/build/opcodes'
+make[2]: Leaving directory '/mnt/lfs/sources/binutils-2.47/build/opcodes'
+make[2]: Entering directory '/mnt/lfs/sources/binutils-2.47/build/gas'
+make  all-recursive
+make[3]: Entering directory '/mnt/lfs/sources/binutils-2.47/build/gas'
+Making all in po
+make[4]: Entering directory '/mnt/lfs/sources/binutils-2.47/build/gas/po'
+make[4]: Nothing to be done for 'all'.
+make[4]: Leaving directory '/mnt/lfs/sources/binutils-2.47/build/gas/po'
+make[4]: Entering directory '/mnt/lfs/sources/binutils-2.47/build/gas'
+  GEN      doc/asconfig.texi
+make[4]: Leaving directory '/mnt/lfs/sources/binutils-2.47/build/gas'
+make[3]: Leaving directory '/mnt/lfs/sources/binutils-2.47/build/gas'
+make[2]: Leaving directory '/mnt/lfs/sources/binutils-2.47/build/gas'
+make[2]: Entering directory '/mnt/lfs/sources/binutils-2.47/build/gprof'
+make  all-recursive
+make[2]: Entering directory '/mnt/lfs/sources/binutils-2.47/build/binutils'
+Making info in po
+make[3]: Entering directory '/mnt/lfs/sources/binutils-2.47/build/binutils/po'
+make[3]: Nothing to be done for 'info'.
+make[3]: Leaving directory '/mnt/lfs/sources/binutils-2.47/build/binutils/po'
+make[3]: Entering directory '/mnt/lfs/sources/binutils-2.47/build/gprof'
+Making all in po
+make[4]: Entering directory '/mnt/lfs/sources/binutils-2.47/build/gprof/po'
+make[4]: Nothing to be done for 'all'.
+make[4]: Leaving directory '/mnt/lfs/sources/binutils-2.47/build/gprof/po'
+Making all in testsuite
+make[4]: Entering directory '/mnt/lfs/sources/binutils-2.47/build/gprof/testsuite'
+make[4]: Nothing to be done for 'all'.
+make[4]: Leaving directory '/mnt/lfs/sources/binutils-2.47/build/gprof/testsuite'
+make[3]: Entering directory '/mnt/lfs/sources/binutils-2.47/build/binutils'
+make[3]: Nothing to be done for 'info-am'.
+make[3]: Leaving directory '/mnt/lfs/sources/binutils-2.47/build/binutils'
+make  all-recursive
+make[4]: Entering directory '/mnt/lfs/sources/binutils-2.47/build/gprof'
+make[4]: Leaving directory '/mnt/lfs/sources/binutils-2.47/build/gprof'
+make[3]: Leaving directory '/mnt/lfs/sources/binutils-2.47/build/gprof'
+make[2]: Leaving directory '/mnt/lfs/sources/binutils-2.47/build/gprof'
+make[3]: Entering directory '/mnt/lfs/sources/binutils-2.47/build/binutils'
+Making all in po
+make[4]: Entering directory '/mnt/lfs/sources/binutils-2.47/build/binutils/po'
+make[4]: Nothing to be done for 'all'.
+make[4]: Leaving directory '/mnt/lfs/sources/binutils-2.47/build/binutils/po'
+make[4]: Entering directory '/mnt/lfs/sources/binutils-2.47/build/binutils'
+make[4]: Leaving directory '/mnt/lfs/sources/binutils-2.47/build/binutils'
+make[3]: Leaving directory '/mnt/lfs/sources/binutils-2.47/build/binutils'
+make[2]: Leaving directory '/mnt/lfs/sources/binutils-2.47/build/binutils'
+make[2]: Entering directory '/mnt/lfs/sources/binutils-2.47/build/ld'
+make  all-recursive
+make[3]: Entering directory '/mnt/lfs/sources/binutils-2.47/build/ld'
+Making all in po
+make[4]: Entering directory '/mnt/lfs/sources/binutils-2.47/build/ld/po'
+make[4]: Nothing to be done for 'all'.
+make[4]: Leaving directory '/mnt/lfs/sources/binutils-2.47/build/ld/po'
+make[4]: Entering directory '/mnt/lfs/sources/binutils-2.47/build/ld'
+make[4]: Leaving directory '/mnt/lfs/sources/binutils-2.47/build/ld'
+make[3]: Leaving directory '/mnt/lfs/sources/binutils-2.47/build/ld'
+make[2]: Leaving directory '/mnt/lfs/sources/binutils-2.47/build/ld'
+make[1]: Leaving directory '/mnt/lfs/sources/binutils-2.47/build'
+lfs:/mnt/lfs/sources/binutils-2.47/build$ 
+
+
