@@ -1,0 +1,23 @@
+utmp, wtmp, btmp files cannot be read via *cat*, they are stored as Binaries.
+
+Info : 
+The /var/log/wtmp file records all logins and logout.
+The /var/log/lastlog file records when each user last logged in.
+The /var/log/faillog file records failed login attempts.
+The /var/log/btmp file records the bad login attempts.
+
+We can use *last* command to red them.
+
+For example,
+~ 
+❯ sudo last -f /var/log/btmp    
+[sudo] password for shivank: 
+lfs      pts/2                         Sun Dec 20 11:07    gone - no logout
+
+btmp begins Sun Dec 20 11:07:47 2026
+
+~ took 3s 
+❯ 
+
+
+
