@@ -1,0 +1,15 @@
+A note
+
+The following command, run as root after the update is complete, will list which processes are using the old
+versions of those libraries (replace libfoo with the name of the library):
+
+*grep -l 'libfoo.*deleted' /proc/*/maps | tr -cd 0-9\\n | xargs -r ps u*
+
+Systemd can be restarted by
+
+*systemctl daemon-reexec*
+
+
+
+
+

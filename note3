@@ -1,0 +1,21 @@
+If using symlink style package management.
+
+Here is the example from the LFS book,
+
+
+For example, suppose you are installing a
+package libfoo-1.1. The following instructions may not install the package properly:
+
+./configure --prefix=/usr/pkg/libfoo/1.1
+make
+make install
+
+The installation will work, but the dependent packages may not link to libfoo as you would expect. If you compile a
+package that links against libfoo, you may notice that it is linked to /usr/pkg/libfoo/1.1/lib/libfoo.so.1 instead of /
+usr/lib/libfoo.so.1 as you would expect. The correct approach is to use the DESTDIR variable to direct the installation.
+This approach works as follows:
+
+./configure --prefix=/usr
+make
+make DESTDIR=/usr/pkg/libfoo/1.1 install
+
