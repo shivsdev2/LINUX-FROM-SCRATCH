@@ -1,0 +1,574 @@
+My GCC build logs:
+
+Hardware : 
+
+CPU: 6-core (2-mt/4-st) 12th Gen Intel Core i3-1215U (-MST AMCP-)
+speed/min/max: 400/400/4400:3300 MHz Kernel: 7.3.9-300.fc45.x86_64 x86_64
+Up: 6d 13h 4m Mem: 5.61/7.47 GiB (75.2%) Storage: 238.47 GiB (49.1% used)
+Procs: 370 Shell: Zsh inxi: 3.3.41
+
+
+(lfs chroot) root:/sources/gcc/build3# pwd
+/sources/gcc/build3
+(lfs chroot) root:/sources/gcc/build3# ls | grep "dummy"
+dummy.log
+(lfs chroot) root:/sources/gcc/build3# cat dummy.log
+Using built-in specs.
+COLLECT_GCC=cc
+COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-pc-linux-gnu/16.2.0/lto-wrapper
+Target: x86_64-pc-linux-gnu
+Configured with: ../configure --prefix=/usr LD=ld --enable-languages=c,c++ --enable-default-pie --enable-default-ssp --enable-host-pie --enable-targets=all --disable-multilib --disable-bootstrap --disable-fixincludes --with-system-zlib
+Thread model: posix
+Supported LTO compression algorithms: zlib
+gcc version 16.2.0 (GCC) 
+COLLECT_GCC_OPTIONS='-v' '-mtune=generic' '-march=x86-64' '-dumpdir' 'a-'
+ /usr/libexec/gcc/x86_64-pc-linux-gnu/16.2.0/cc1 -quiet -v - -quiet -dumpdir a- -dumpbase - -mtune=generic -march=x86-64 -version -o /tmp/cctV39cl.s
+GNU C23 (GCC) version 16.2.0 (x86_64-pc-linux-gnu)
+        compiled by GNU C version 16.2.0, GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.4.1, isl version none
+GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+ignoring nonexistent directory "/usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../x86_64-pc-linux-gnu/include"
+#include "..." search starts here:
+#include <...> search starts here:
+ /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/include
+ /usr/local/include
+ /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/include-fixed
+ /usr/include
+End of search list.
+Compiler executable checksum: 8dbf0803ecf8be2f7178d0f09bb9ddb3
+COLLECT_GCC_OPTIONS='-v' '-mtune=generic' '-march=x86-64' '-dumpdir' 'a-'
+ as -v --64 -o /tmp/cc3FpkX2.o /tmp/cctV39cl.s
+GNU assembler version 2.47 (x86_64-pc-linux-gnu) using BFD version (GNU Binutils) 2.47.20260726
+COMPILER_PATH=/usr/libexec/gcc/x86_64-pc-linux-gnu/16.2.0/:/usr/libexec/gcc/x86_64-pc-linux-gnu/16.2.0/:/usr/libexec/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/:/usr/lib/gcc/x86_64-pc-linux-gnu/
+LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/:/usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../:/lib/:/usr/lib/
+COLLECT_GCC_OPTIONS='-v' '-mtune=generic' '-march=x86-64' '-dumpdir' 'a.'
+ /usr/libexec/gcc/x86_64-pc-linux-gnu/16.2.0/collect2 -plugin /usr/libexec/gcc/x86_64-pc-linux-gnu/16.2.0/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-pc-linux-gnu/16.2.0/lto-wrapper -plugin-opt=-fresolution=/tmp/ccPf3ErT.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../.. -L/lib -L/usr/lib /tmp/cc3FpkX2.o --verbose -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../lib/crtn.o
+GNU ld (GNU Binutils) 2.47.20260726
+  Supported emulations:
+   elf_x86_64
+   elf_i386
+   elf32_x86_64
+using internal linker script:
+==================================================
+/* Script for -pie -z combreloc -z separate-code */
+/* Copyright (C) 2014-2026 Free Software Foundation, Inc.
+   Copying and distribution of this script, with or without modification,
+   are permitted in any medium without royalty provided the copyright
+   notice and this notice are preserved.  */
+OUTPUT_FORMAT("elf64-x86-64", "elf64-x86-64", "elf64-x86-64")
+OUTPUT_ARCH(i386:x86-64)
+ENTRY(_start)
+SEARCH_DIR("/usr/x86_64-pc-linux-gnu/lib64"); SEARCH_DIR("/usr/lib"); SEARCH_DIR("/usr/x86_64-pc-linux-gnu/lib");
+SECTIONS
+{
+  PROVIDE (__executable_start = SEGMENT_START("text-segment", 0));
+  . = SEGMENT_START("text-segment", 0) + SIZEOF_HEADERS;
+  /* Place the build-id as close to the ELF headers as possible.  This
+     maximises the chance the build-id will be present in core files,
+     which GDB can then use to locate the associated debuginfo file.  */
+  .note.gnu.build-id  : { *(.note.gnu.build-id) }
+  .interp         : { *(.interp) }
+  .hash           : { *(.hash) }
+  .gnu.hash       : { *(.gnu.hash) }
+  .dynsym         : { *(.dynsym) }
+  .dynstr         : { *(.dynstr) }
+  .gnu.version    : { *(.gnu.version) }
+  .gnu.version_d  : { *(.gnu.version_d) }
+  .gnu.version_r  : { *(.gnu.version_r) }
+  .rela.dyn       :
+    {
+      *(.rela.init)
+      *(.rela.text .rela.text.* .rela.gnu.linkonce.t.*)
+      *(.rela.fini)
+      *(.rela.rodata .rela.rodata.* .rela.gnu.linkonce.r.*)
+      *(.rela.data .rela.data.* .rela.gnu.linkonce.d.*)
+      *(.rela.tdata .rela.tdata.* .rela.gnu.linkonce.td.*)
+      *(.rela.tbss .rela.tbss.* .rela.gnu.linkonce.tb.*)
+      *(.rela.ctors)
+      *(.rela.dtors)
+      *(.rela.got)
+      *(.rela.tls)
+      *(.rela.bss .rela.bss.* .rela.gnu.linkonce.b.*)
+      *(.rela.ldata .rela.ldata.* .rela.gnu.linkonce.l.*)
+      *(.rela.lbss .rela.lbss.* .rela.gnu.linkonce.lb.*)
+      *(.rela.lrodata .rela.lrodata.* .rela.gnu.linkonce.lr.*)
+      *(.rela.ifunc)
+    }
+  .rela.plt       :
+    {
+      *(.rela.plt)
+      *(.rela.iplt)
+    }
+  .relr.dyn : { *(.relr.dyn) }
+  /* Align the text segment.  */
+  . = ALIGN(CONSTANT (MAXPAGESIZE));
+  /* Start of the executable code region.  */
+  .init           :
+  {
+    KEEP (*(SORT_NONE(.init)))
+  }
+  .plt            : { *(.plt) *(.iplt) }
+.plt.got        : { *(.plt.got) }
+.plt.sec        : { *(.plt.sec) }
+  .text           :
+  {
+    *(.text.unlikely .text.*_unlikely .text.unlikely.*)
+    *(.text.exit .text.exit.*)
+    *(.text.startup .text.startup.*)
+    *(.text.hot .text.hot.*)
+    *(SORT(.text.sorted.*))
+    *(.text .stub .text.* .gnu.linkonce.t.*)
+    /* .gnu.warning sections are handled specially by elf.em.  */
+    *(.gnu.warning)
+  }
+  .fini           :
+  {
+    KEEP (*(SORT_NONE(.fini)))
+  }
+  PROVIDE (__etext = .);
+  PROVIDE (_etext = .);
+  PROVIDE (etext = .);
+  /* Align the text segment.  */
+  . = ALIGN(CONSTANT (MAXPAGESIZE));
+  /* Start of the Read Only Data region.  */
+  /* Adjust the address for the rodata segment.  We want to adjust up to
+     the same address within the page on the next page up.  */
+  . = SEGMENT_START("rodata-segment", ALIGN(CONSTANT (MAXPAGESIZE)) + (. & (CONSTANT (MAXPAGESIZE) - 1)));
+  .rodata         : { *(.rodata .rodata.* .gnu.linkonce.r.*) }
+  .rodata1        : { *(.rodata1) }
+  .eh_frame_hdr   : { *(.eh_frame_hdr) *(.eh_frame_entry .eh_frame_entry.*) }
+  .eh_frame       : ONLY_IF_RO { KEEP (*(.eh_frame)) *(.eh_frame.*) }
+  .sframe         : ONLY_IF_RO { KEEP (*(.sframe)) *(.sframe.*) }
+  .gcc_except_table   : ONLY_IF_RO { *(.gcc_except_table .gcc_except_table.*) }
+  .gnu_extab   : ONLY_IF_RO { *(.gnu_extab*) }
+  /* These sections are generated by the Sun/Oracle C++ compiler.  */
+  .exception_ranges   : ONLY_IF_RO { *(.exception_ranges*) }
+  /* Various note sections.  Placed here so that they are always included
+     in the read-only segment and not treated as orphan sections.  The
+     current orphan handling algorithm does place note sections after R/O
+     data, but this is not guaranteed to always be the case.  */
+  .note.build-id :      { *(.note.build-id) }
+  .note.GNU-stack :     { *(.note.GNU-stack) }
+  .note.gnu.property :  { *(.note.gnu.property) }
+  .note.ABI-tag :       { *(.note.ABI-tag) }
+  .note.package :       { *(.note.package) }
+  .note.dlopen :        { *(.note.dlopen) }
+  .note.netbsd.ident :  { *(.note.netbsd.ident) }
+  .note.openbsd.ident : { *(.note.openbsd.ident) }
+  /* Start of the Read Write Data region.  */
+  /* Adjust the address for the data segment.  We want to adjust up to
+     the same address within the page on the next page up.  */
+  . = DATA_SEGMENT_ALIGN (CONSTANT (MAXPAGESIZE), CONSTANT (COMMONPAGESIZE));
+  /* Exception handling.  */
+  .eh_frame       : ONLY_IF_RW { KEEP (*(.eh_frame)) *(.eh_frame.*) }
+  .sframe         : ONLY_IF_RW { KEEP (*(.sframe)) *(.sframe.*) }
+  .gnu_extab      : ONLY_IF_RW { *(.gnu_extab) }
+  .gcc_except_table   : ONLY_IF_RW { *(.gcc_except_table .gcc_except_table.*) }
+  .exception_ranges   : ONLY_IF_RW { *(.exception_ranges*) }
+  /* Thread Local Storage sections.  */
+  .tdata          :
+   {
+     PROVIDE_HIDDEN (__tdata_start = .);
+     *(.tdata .tdata.* .gnu.linkonce.td.*)
+   }
+  .tbss           : { *(.tbss .tbss.* .gnu.linkonce.tb.*) *(.tcommon) }
+  .preinit_array    :
+  {
+    PROVIDE_HIDDEN (__preinit_array_start = .);
+    KEEP (*(.preinit_array))
+    PROVIDE_HIDDEN (__preinit_array_end = .);
+  }
+  .init_array    :
+  {
+    PROVIDE_HIDDEN (__init_array_start = .);
+    KEEP (*(SORT_BY_INIT_PRIORITY(.init_array.*) SORT_BY_INIT_PRIORITY(.ctors.*)))
+    KEEP (*(.init_array EXCLUDE_FILE (*crtbegin.o *crtbegin?.o *crtend.o *crtend?.o ) .ctors))
+    PROVIDE_HIDDEN (__init_array_end = .);
+  }
+  .fini_array    :
+  {
+    PROVIDE_HIDDEN (__fini_array_start = .);
+    KEEP (*(SORT_BY_INIT_PRIORITY(.fini_array.*) SORT_BY_INIT_PRIORITY(.dtors.*)))
+    KEEP (*(.fini_array EXCLUDE_FILE (*crtbegin.o *crtbegin?.o *crtend.o *crtend?.o ) .dtors))
+    PROVIDE_HIDDEN (__fini_array_end = .);
+  }
+  .ctors          :
+  {
+    /* gcc uses crtbegin.o to find the start of
+       the constructors, so we make sure it is
+       first.  Because this is a wildcard, it
+       doesn't matter if the user does not
+       actually link against crtbegin.o; the
+       linker won't look for a file to match a
+       wildcard.  The wildcard also means that it
+       doesn't matter which directory crtbegin.o
+       is in.  */
+    KEEP (*crtbegin.o(.ctors))
+    KEEP (*crtbegin?.o(.ctors))
+    /* We don't want to include the .ctor section from
+       the crtend.o file until after the sorted ctors.
+       The .ctor section from the crtend file contains the
+       end of ctors marker and it must be last */
+    KEEP (*(EXCLUDE_FILE (*crtend.o *crtend?.o ) .ctors))
+    KEEP (*(SORT(.ctors.*)))
+    KEEP (*(.ctors))
+  }
+  .dtors          :
+  {
+    KEEP (*crtbegin.o(.dtors))
+    KEEP (*crtbegin?.o(.dtors))
+    KEEP (*(EXCLUDE_FILE (*crtend.o *crtend?.o ) .dtors))
+    KEEP (*(SORT(.dtors.*)))
+    KEEP (*(.dtors))
+  }
+  .jcr            : { KEEP (*(.jcr)) }
+  .data.rel.ro : { *(.data.rel.ro.local* .gnu.linkonce.d.rel.ro.local.*) *(.data.rel.ro .data.rel.ro.* .gnu.linkonce.d.rel.ro.*) }
+  .dynamic        : { *(.dynamic) }
+  .got            : { *(.got) *(.igot) }
+  . = DATA_SEGMENT_RELRO_END (SIZEOF (.got.plt) >= 24 ? 24 : 0, .);
+  .got.plt        : { *(.got.plt) *(.igot.plt) }
+  .data           :
+  {
+    *(.data .data.* .gnu.linkonce.d.*)
+    SORT(CONSTRUCTORS)
+  }
+  .data1          : { *(.data1) }
+  _edata = .;
+  PROVIDE (edata = .);
+  . = ALIGN(ALIGNOF(NEXT_SECTION));
+  __bss_start = .;
+  .bss            :
+  {
+    *(.dynbss)
+    *(.bss .bss.* .gnu.linkonce.b.*)
+    *(COMMON)
+    /* Align here to ensure that in the common case of there only being one
+       type of .bss section, the section occupies space up to _end.
+       Align after .bss to ensure correct alignment even if the
+       .bss section disappears because there are no input sections.
+       FIXME: Why do we need it? When there is no .bss section, we do not
+       pad the .data section.  */
+      . = ALIGN(. != 0 ? 64 / 8 : 1);
+  }
+    .lbss   :
+    {
+      *(.dynlbss)
+      *(.lbss .lbss.* .gnu.linkonce.lb.*)
+      *(LARGE_COMMON)
+    }
+    . = ALIGN(64 / 8);
+  /* Start of the Large Data region.  */
+  . = SEGMENT_START("ldata-segment", .);
+  .lrodata   ALIGN(CONSTANT (MAXPAGESIZE)) + (. & (CONSTANT (MAXPAGESIZE) - 1)) :
+  {
+    *(.lrodata .lrodata.* .gnu.linkonce.lr.*)
+  }
+  .ldata   ALIGN(CONSTANT (MAXPAGESIZE)) + (. & (CONSTANT (MAXPAGESIZE) - 1)) :
+  {
+    *(.ldata .ldata.* .gnu.linkonce.l.*)
+      . = ALIGN(. != 0 ? 64 / 8 : 1);
+  }
+  . = ALIGN(64 / 8);
+  _end = .;
+  PROVIDE (end = .);
+  . = DATA_SEGMENT_END (.);
+  /* Start of the Tiny Data region.  */
+  /* Stabs debugging sections.  */
+  .stab          0 : { *(.stab) }
+  .stabstr       0 : { *(.stabstr) }
+  .stab.excl     0 : { *(.stab.excl) }
+  .stab.exclstr  0 : { *(.stab.exclstr) }
+  .stab.index    0 : { *(.stab.index) }
+  .stab.indexstr 0 : { *(.stab.indexstr) }
+  .comment 0 (INFO) : { *(.comment); LINKER_VERSION; }
+  .gnu.build.attributes : { *(.gnu.build.attributes .gnu.build.attributes.*) }
+  /* DWARF debug sections.
+     Symbols in the DWARF debugging sections are relative to the beginning
+     of the section so we begin them at 0.  */
+  /* DWARF 1.  */
+  .debug          0 : { *(.debug) }
+  .line           0 : { *(.line) }
+  /* GNU DWARF 1 extensions.  */
+  .debug_srcinfo  0 : { *(.debug_srcinfo) }
+  .debug_sfnames  0 : { *(.debug_sfnames) }
+  /* DWARF 1.1 and DWARF 2.  */
+  .debug_aranges  0 : { *(.debug_aranges) }
+  .debug_pubnames 0 : { *(.debug_pubnames) }
+  /* DWARF 2.  */
+  .debug_info     0 : { *(.debug_info .gnu.linkonce.wi.*) }
+  .debug_abbrev   0 : { *(.debug_abbrev) }
+  .debug_line     0 : { *(.debug_line .debug_line.* .debug_line_end) }
+  .debug_frame    0 : { *(.debug_frame) }
+  .debug_str      0 : { *(.debug_str) }
+  .debug_loc      0 : { *(.debug_loc) }
+  .debug_macinfo  0 : { *(.debug_macinfo) }
+  /* SGI/MIPS DWARF 2 extensions.  */
+  .debug_weaknames 0 : { *(.debug_weaknames) }
+  .debug_funcnames 0 : { *(.debug_funcnames) }
+  .debug_typenames 0 : { *(.debug_typenames) }
+  .debug_varnames  0 : { *(.debug_varnames) }
+  /* DWARF 3.  */
+  .debug_pubtypes 0 : { *(.debug_pubtypes) }
+  .debug_ranges   0 : { *(.debug_ranges) }
+  /* DWARF 5.  */
+  .debug_addr     0 : { *(.debug_addr) }
+  .debug_line_str 0 : { *(.debug_line_str) }
+  .debug_loclists 0 : { *(.debug_loclists) }
+  .debug_macro    0 : { *(.debug_macro) }
+  .debug_names    0 : { *(.debug_names) }
+  .debug_rnglists 0 : { *(.debug_rnglists) }
+  .debug_str_offsets 0 : { *(.debug_str_offsets) }
+  .debug_sup      0 : { *(.debug_sup) }
+  .gnu.attributes 0 : { KEEP (*(.gnu.attributes)) }
+  /DISCARD/ : { *(.note.GNU-stack) *(.gnu_debuglink) *(.gnu.lto_*) *(.gnu_object_only) }
+}
+
+
+==================================================
+/usr/bin/ld: mode elf_x86_64
+attempt to open /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../lib/Scrt1.o succeeded
+/usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../lib/Scrt1.o
+attempt to open /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../lib/crti.o succeeded
+/usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../lib/crti.o
+attempt to open /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/crtbeginS.o succeeded
+/usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/crtbeginS.o
+attempt to open /tmp/cc3FpkX2.o succeeded
+/tmp/cc3FpkX2.o
+attempt to open /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/libgcc.so failed
+attempt to open /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/libgcc.a succeeded
+/usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/libgcc.a
+attempt to open /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/libgcc_s_asneeded.so failed
+attempt to open /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/libgcc_s_asneeded.a failed
+attempt to open /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../lib/libgcc_s_asneeded.so succeeded
+opened script file /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../lib/libgcc_s_asneeded.so
+/usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../lib/libgcc_s_asneeded.so
+opened script file /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../lib/libgcc_s_asneeded.so
+attempt to open /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/libgcc_s.so failed
+attempt to open /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/libgcc_s.a failed
+attempt to open /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../lib/libgcc_s.so succeeded
+opened script file /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../lib/libgcc_s.so
+/usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../lib/libgcc_s.so
+opened script file /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../lib/libgcc_s.so
+attempt to open /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../lib/libgcc_s.so.1 succeeded
+/usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../lib/libgcc_s.so.1
+attempt to open /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/libgcc.so failed
+attempt to open /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/libgcc.a succeeded
+/usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/libgcc.a
+attempt to open /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/libatomic_asneeded.so failed
+attempt to open /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/libatomic_asneeded.a failed
+attempt to open /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../lib/libatomic_asneeded.so succeeded
+opened script file /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../lib/libatomic_asneeded.so
+/usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../lib/libatomic_asneeded.so
+opened script file /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../lib/libatomic_asneeded.so
+attempt to open /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/libatomic.so failed
+attempt to open /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/libatomic.a failed
+attempt to open /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../lib/libatomic.so succeeded
+/usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../lib/libatomic.so
+attempt to open /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/libc.so failed
+attempt to open /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/libc.a failed
+attempt to open /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../lib/libc.so succeeded
+opened script file /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../lib/libc.so
+/usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../lib/libc.so
+opened script file /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../lib/libc.so
+attempt to open /usr/lib/libc.so.6 succeeded
+/usr/lib/libc.so.6
+attempt to open /usr/lib/libc_nonshared.a succeeded
+/usr/lib/libc_nonshared.a
+attempt to open /usr/lib/ld-linux-x86-64.so.2 succeeded
+/usr/lib/ld-linux-x86-64.so.2
+/usr/lib/libc_nonshared.a
+/usr/lib/ld-linux-x86-64.so.2
+attempt to open /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/libgcc.so failed
+attempt to open /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/libgcc.a succeeded
+/usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/libgcc.a
+attempt to open /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/libgcc_s_asneeded.so failed
+attempt to open /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/libgcc_s_asneeded.a failed
+attempt to open /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../lib/libgcc_s_asneeded.so succeeded
+opened script file /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../lib/libgcc_s_asneeded.so
+/usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../lib/libgcc_s_asneeded.so
+opened script file /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../lib/libgcc_s_asneeded.so
+attempt to open /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/libgcc_s.so failed
+attempt to open /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/libgcc_s.a failed
+attempt to open /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../lib/libgcc_s.so succeeded
+opened script file /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../lib/libgcc_s.so
+/usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../lib/libgcc_s.so
+opened script file /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../lib/libgcc_s.so
+attempt to open /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../lib/libgcc_s.so.1 succeeded
+/usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../lib/libgcc_s.so.1
+attempt to open /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/libgcc.so failed
+attempt to open /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/libgcc.a succeeded
+/usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/libgcc.a
+attempt to open /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/crtendS.o succeeded
+/usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/crtendS.o
+attempt to open /usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../lib/crtn.o succeeded
+/usr/lib/gcc/x86_64-pc-linux-gnu/16.2.0/../../../../lib/crtn.o
+ld-linux-x86-64.so.2 needed by /usr/lib/libc.so.6
+found ld-linux-x86-64.so.2 at /usr/lib/ld-linux-x86-64.so.2
+COLLECT_GCC_OPTIONS='-v' '-mtune=generic' '-march=x86-64' '-dumpdir' 'a.'
+
+
+
+
+
+
+**************************   *************************   *************************   *************************  
+
+My Test logs summary (../contrib/test_summary -t) 
+
+(lfs chroot) root:/sources/gcc/build3# ../contrib/test_summary -t
+cat <<'EOF' |
+LAST_UPDATED: Obtained from git: releases/gcc-16.2.0 revision 78d4ac73dd391005b895a6148cd9831e28e1208b
+
+Native configuration is x86_64-pc-linux-gnu
+
+                === g++ tests ===
+
+
+Running target unix
+FAIL: g++.target/i386/memset-pr108585-1a.C   check-function-bodies _Z6squarei
+FAIL: g++.target/i386/memset-pr108585-1b.C   check-function-bodies _Z6squarei
+FAIL: g++.target/i386/mv-symbols1.C  -std=gnu++20  scan-assembler-times \\n\\tcall\\t_Z3fooi.ifunc\\n 1
+FAIL: g++.target/i386/mv-symbols1.C  -std=gnu++20  scan-assembler-times \\n\\tcall\\t_Z3foov.ifunc\\n 1
+FAIL: g++.target/i386/mv-symbols1.C  -std=gnu++26  scan-assembler-times \\n\\tcall\\t_Z3fooi.ifunc\\n 1
+FAIL: g++.target/i386/mv-symbols1.C  -std=gnu++26  scan-assembler-times \\n\\tcall\\t_Z3foov.ifunc\\n 1
+FAIL: g++.target/i386/mv-symbols1.C  -std=gnu++98  scan-assembler-times \\n\\tcall\\t_Z3fooi.ifunc\\n 1
+FAIL: g++.target/i386/mv-symbols1.C  -std=gnu++98  scan-assembler-times \\n\\tcall\\t_Z3foov.ifunc\\n 1
+FAIL: g++.target/i386/mv-symbols3.C  -std=gnu++20  scan-assembler-times \\n\\tcall\\t_Z3foov.ifunc\\n 1
+FAIL: g++.target/i386/mv-symbols3.C  -std=gnu++26  scan-assembler-times \\n\\tcall\\t_Z3foov.ifunc\\n 1
+FAIL: g++.target/i386/mv-symbols3.C  -std=gnu++98  scan-assembler-times \\n\\tcall\\t_Z3foov.ifunc\\n 1
+FAIL: g++.target/i386/mv-symbols4.C  -std=gnu++20  scan-assembler-times \\n\\tcall\\t_Z3foov.ifunc\\n 1
+FAIL: g++.target/i386/mv-symbols4.C  -std=gnu++26  scan-assembler-times \\n\\tcall\\t_Z3foov.ifunc\\n 1
+FAIL: g++.target/i386/mv-symbols4.C  -std=gnu++98  scan-assembler-times \\n\\tcall\\t_Z3foov.ifunc\\n 1
+FAIL: g++.target/i386/mv-symbols5.C  -std=gnu++20  scan-assembler-times \\n\\tcall\\t_Z3foov.ifunc\\n 1
+FAIL: g++.target/i386/mv-symbols5.C  -std=gnu++26  scan-assembler-times \\n\\tcall\\t_Z3foov.ifunc\\n 1
+FAIL: g++.target/i386/mv-symbols5.C  -std=gnu++98  scan-assembler-times \\n\\tcall\\t_Z3foov.ifunc\\n 1
+FAIL: g++.target/i386/mvc-symbols1.C  -std=gnu++20  scan-assembler-times \\n\\tcall\\t_Z3fooi\\n 1
+FAIL: g++.target/i386/mvc-symbols1.C  -std=gnu++20  scan-assembler-times \\n\\tcall\\t_Z3foov\\n 1
+FAIL: g++.target/i386/mvc-symbols1.C  -std=gnu++26  scan-assembler-times \\n\\tcall\\t_Z3fooi\\n 1
+FAIL: g++.target/i386/mvc-symbols1.C  -std=gnu++26  scan-assembler-times \\n\\tcall\\t_Z3foov\\n 1
+FAIL: g++.target/i386/mvc-symbols1.C  -std=gnu++98  scan-assembler-times \\n\\tcall\\t_Z3fooi\\n 1
+FAIL: g++.target/i386/mvc-symbols1.C  -std=gnu++98  scan-assembler-times \\n\\tcall\\t_Z3foov\\n 1
+FAIL: g++.target/i386/mvc-symbols3.C  -std=gnu++20  scan-assembler-times \\n\\tcall\\t_Z3fooi\\n 1
+FAIL: g++.target/i386/mvc-symbols3.C  -std=gnu++20  scan-assembler-times \\n\\tcall\\t_Z3foov\\n 1
+FAIL: g++.target/i386/mvc-symbols3.C  -std=gnu++26  scan-assembler-times \\n\\tcall\\t_Z3fooi\\n 1
+FAIL: g++.target/i386/mvc-symbols3.C  -std=gnu++26  scan-assembler-times \\n\\tcall\\t_Z3foov\\n 1
+FAIL: g++.target/i386/mvc-symbols3.C  -std=gnu++98  scan-assembler-times \\n\\tcall\\t_Z3fooi\\n 1
+FAIL: g++.target/i386/mvc-symbols3.C  -std=gnu++98  scan-assembler-times \\n\\tcall\\t_Z3foov\\n 1
+FAIL: g++.target/i386/pr112824-2.C   scan-assembler-not vmov.*[ \\\\t]+[^\\n]*%rsp
+FAIL: g++.target/i386/pr116896-1.C  -std=gnu++20  scan-assembler-times \\tjp\\t 1
+FAIL: g++.target/i386/pr116896-1.C  -std=gnu++23  scan-assembler-times \\tjp\\t 1
+FAIL: g++.target/i386/pr116896-1.C  -std=gnu++26  scan-assembler-times \\tjp\\t 1
+
+                === g++ Summary ===
+
+# of expected passes            267590
+# of unexpected failures        33
+# of expected failures          2373
+# of unsupported tests          2023
+/sources/gcc/build3/gcc/xg++  version 16.2.0 (GCC) 
+
+                === gcc tests ===
+
+
+Running target unix
+FAIL: gcc.dg/ipa/pr122458.c (test for excess errors)
+FAIL: gcc.dg/lto/toplevel-extended-asm-1 c_lto_toplevel-extended-asm-1_0.o-c_lto_toplevel-extended-asm-1_1.o link, -O2 -flto -flto-partition=1to1
+FAIL: gcc.dg/lto/toplevel-simple-asm-1 c_lto_toplevel-simple-asm-1_0.o-c_lto_toplevel-simple-asm-1_1.o link, -O2 -flto -flto-toplevel-asm-heuristics -flto-partition=1to1
+FAIL: gcc.dg/lto/toplevel-simple-asm-1 c_lto_toplevel-simple-asm-1_0.o-c_lto_toplevel-simple-asm-1_1.o link, -O2 -flto -flto-toplevel-asm-heuristics -flto-partition=cache
+FAIL: gcc.dg/lto/toplevel-simple-asm-1 c_lto_toplevel-simple-asm-1_0.o-c_lto_toplevel-simple-asm-1_1.o link, -O2 -flto -flto-toplevel-asm-heuristics -flto-partition=max
+FAIL: gcc.dg/plugin/crash-test-nested-ice.c -fplugin=./crash_test_plugin.so  (test .sarif output for UTF-8-encoded parseable JSON)
+FAIL: gcc.dg/plugin/crash-test-nested-ice.c -fplugin=./crash_test_plugin.so  dg-regexp 13 not found: "during GIMPLE pass: crash_test"
+XPASS: gcc.dg/plugin/crash-test-nested-ice.c -fplugin=./crash_test_plugin.so (internal compiler error)
+FAIL: gcc.dg/plugin/crash-test-nested-ice.c -fplugin=./crash_test_plugin.so (test for excess errors)
+FAIL: gcc.dg/plugin/crash-test-nested-write-through-null.c -fplugin=./crash_test_plugin.so  (test .sarif output for UTF-8-encoded parseable JSON)
+FAIL: gcc.dg/plugin/crash-test-nested-write-through-null.c -fplugin=./crash_test_plugin.so  dg-regexp 13 not found: "during GIMPLE pass: crash_test"
+XPASS: gcc.dg/plugin/crash-test-nested-write-through-null.c -fplugin=./crash_test_plugin.so (internal compiler error)
+FAIL: gcc.dg/plugin/crash-test-nested-write-through-null.c -fplugin=./crash_test_plugin.so (test for excess errors)
+FAIL: gcc.target/i386/auto-init-padding-9.c check-function-bodies foo
+FAIL: gcc.target/i386/builtin-memmove-12.c check-function-bodies foo
+FAIL: gcc.target/i386/builtin-memmove-13.c check-function-bodies foo
+FAIL: gcc.target/i386/memcpy-pr120683-2.c check-function-bodies foo
+FAIL: gcc.target/i386/memcpy-pr120683-3.c check-function-bodies foo
+FAIL: gcc.target/i386/memcpy-pr120683-4.c check-function-bodies foo
+FAIL: gcc.target/i386/memcpy-pr120683-5.c check-function-bodies foo
+FAIL: gcc.target/i386/memcpy-pr120683-6.c check-function-bodies foo
+FAIL: gcc.target/i386/memcpy-pr120683-7.c check-function-bodies foo
+FAIL: gcc.target/i386/memset-pr120683-13.c check-function-bodies foo
+FAIL: gcc.target/i386/memset-pr120683-17.c check-function-bodies foo
+FAIL: gcc.target/i386/memset-pr120683-18.c check-function-bodies foo
+FAIL: gcc.target/i386/memset-pr120683-19.c check-function-bodies foo
+FAIL: gcc.target/i386/memset-pr120683-20.c check-function-bodies foo
+FAIL: gcc.target/i386/memset-pr120683-21.c check-function-bodies foo
+FAIL: gcc.target/i386/memset-pr120683-22.c check-function-bodies foo
+FAIL: gcc.target/i386/memset-pr120683-23.c check-function-bodies foo
+FAIL: gcc.target/i386/memset-pr70308-1a.c check-function-bodies foo
+FAIL: gcc.target/i386/memset-pr70308-1b.c check-function-bodies foo
+FAIL: gcc.target/i386/pr111657-1.c check-function-bodies bar
+FAIL: gcc.target/i386/pr115102.c scan-assembler bswaphisi2_lowpart
+FAIL: gcc.target/i386/pr116896.c scan-assembler-times \\tjp\\t 2
+FAIL: gcc.target/i386/pr120881-2a.c check-function-bodies f2
+FAIL: gcc.target/i386/pr122343-4a.c check-function-bodies foo
+FAIL: gcc.target/i386/pr125355-2.c check-function-bodies foo.cold
+FAIL: gcc.target/i386/pr125355.c check-function-bodies foo
+FAIL: gcc.target/i386/shift-gf2p8affine-2.c execution test
+FAIL: gcc.target/i386/xchg-4.c scan-assembler rolw
+FAIL: gcc.target/i386/xchg-4.c scan-assembler-not mov
+
+                === gcc Summary ===
+
+# of expected passes            218831
+# of unexpected failures        40
+# of unexpected successes       2
+# of expected failures          1569
+# of unsupported tests          3992
+/sources/gcc/build3/gcc/xgcc  version 16.2.0 (GCC) 
+
+                === libatomic tests ===
+
+
+Running target unix
+
+                === libatomic Summary ===
+
+# of expected passes            54
+                === libgomp tests ===
+
+
+Running target unix
+FAIL: libgomp.c/alloc-pinned-3.c execution test
+FAIL: libgomp.c/alloc-pinned-4.c execution test
+FAIL: libgomp.c/alloc-pinned-6.c execution test
+
+                === libgomp Summary ===
+
+# of expected passes            6120
+# of unexpected failures        3
+# of expected failures          46
+# of unsupported tests          487
+                === libitm tests ===
+
+
+Running target unix
+
+                === libitm Summary ===
+
+# of expected passes            44
+# of expected failures          3
+# of unsupported tests          1
+                === libstdc++ tests ===
+
+
+Running target unix
+
+                === libstdc++ Summary ===
+
+# of expected passes            17879
+# of expected failures          122
+# of unsupported tests          837
+
+Compiler version: 16.2.0 (GCC) 
+Platform: x86_64-pc-linux-gnu
+configure flags: --prefix=/usr LD=ld --enable-languages=c,c++ --enable-default-pie --enable-default-ssp --enable-host-pie --enable-targets=all --disable-multilib --disable-bootstrap --disable-fixincludes --with-system-zlib
+EOF
+Mail -s "Results for 16.2.0 (GCC) testsuite on x86_64-pc-linux-gnu" gcc-testresults@gcc.gnu.org &&
+true
+(lfs chroot) root:/sources/gcc/build3# 
