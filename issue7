@@ -1,0 +1,58 @@
+Vim build failed, with logs
+
+Failures:  
+       From test_terminal.vim:
+       Found errors in Test_terminal_composing_unicode():
+       Run 1, 21:38:41 - 21:38:41 in  0.092694 seconds:
+       command line..script /sources/vim-9.2.1025/src/testdir/runtest.vim[636]..function RunTheTest[63]..Test_terminal_composing_unicode line 32: Pattern 'echo äbc' does
+not match 'sh-5.3$ echo a\\314\\210bc'
+       command line..script /sources/vim-9.2.1025/src/testdir/runtest.vim[636]..function RunTheTest[63]..Test_terminal_composing_unicode line 44: Pattern 'echo がぎぐげご
+' does not match 'sh-5.3$ echo \\343\\201\\213\\343\\202\\231\\343\\201\\216\\343\\201\\217\\343\\202\\231\\343\\201\\222\\343\\201\\223\\343\\202\\231'
+       command line..script /sources/vim-9.2.1025/src/testdir/runtest.vim[636]..function RunTheTest[63]..Test_terminal_composing_unicode line 63: Pattern 'echo abc ̈' does
+not match 'sh-5.3$ echo abc\\302\\240\\314\\210'
+       Run 2, 21:38:43 - 21:38:44 in  0.319788 seconds:
+       command line..script /sources/vim-9.2.1025/src/testdir/runtest.vim[677]..function RunTheTest[63]..Test_terminal_composing_unicode line 32: Pattern 'echo äbc' does
+not match 'sh-5.3$ echo a\\314\\210bc'
+       command line..script /sources/vim-9.2.1025/src/testdir/runtest.vim[677]..function RunTheTest[63]..Test_terminal_composing_unicode line 44: Pattern 'echo がぎぐげご
+' does not match 'sh-5.3$ echo \\343\\201\\213\\343\\202\\231\\343\\201\\216\\343\\201\\217\\343\\202\\231\\343\\201\\222\\343\\201\\223\\343\\202\\231'
+       command line..script /sources/vim-9.2.1025/src/testdir/runtest.vim[677]..function RunTheTest[63]..Test_terminal_composing_unicode line 63: Pattern 'echo abc ̈' does
+not match 'sh-5.3$ echo abc\\302\\240\\314\\210'
+       Run 3, 21:38:48 - 21:38:48 in  0.765046 seconds:
+       command line..script /sources/vim-9.2.1025/src/testdir/runtest.vim[677]..function RunTheTest[63]..Test_terminal_composing_unicode line 32: Pattern 'echo äbc' does
+not match 'sh-5.3$ echo a\\314\\210bc'
+       command line..script /sources/vim-9.2.1025/src/testdir/runtest.vim[677]..function RunTheTest[63]..Test_terminal_composing_unicode line 44: Pattern 'echo がぎぐげご
+' does not match 'sh-5.3$ echo \\343\\201\\213\\343\\202\\231\\343\\201\\216\\343\\201\\217\\343\\202\\231\\343\\201\\222\\343\\201\\223\\343\\202\\231'
+       command line..script /sources/vim-9.2.1025/src/testdir/runtest.vim[677]..function RunTheTest[63]..Test_terminal_composing_unicode line 63: Pattern 'echo abc ̈' does
+not match 'sh-5.3$ echo abc\\302\\240\\314\\210'
+       Flaky test failed too often, giving up
+
+TEST FAILURE
+make[2]: *** [Makefile:58: report] Error 1
+make[2]: Leaving directory '/sources/vim-9.2.1025/src/testdir'
+make[1]: *** [Makefile:2255: scripttests] Error 2
+make[1]: Leaving directory '/sources/vim-9.2.1025/src'
+make: *** [Makefile:42: test] Error 2
+(lfs chroot) root:/sources/vim-9.2.1025#
+
+
+After some investigation, it was a locale problem in the environment, 
+Expected was *echo äbc* but we got *echo a\314\210bc*.
+Bash does that when it isnt running UTF-8 locale, it was my mistake to change that :<
+
+
+Fix :
+
+localedef -i en_US -f UTF-8 en_US.UTF-8
+unset LC_ALL
+
+and the test completed succesfully :)
+
+
+== SUMMARY SYNTAX TESTS ==
+Test run on 2026 Dec 25 21:49:56
+OK: 283
+FAILED: 0: []
+skipped: 0
+
+
+
